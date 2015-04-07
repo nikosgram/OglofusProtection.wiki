@@ -1,0 +1,57 @@
+=== Default config:
+[source,json]
+----
+{
+  "onBreakEffect": {
+    "enabled": true,
+    "effect": "FLAME"
+  },
+  "onPlaceEffect": {
+    "enabled": true,
+    "effect": "CLOUD"
+  },
+  "protectionBlock": "SPONGE",
+  "protectionFlags": {
+    "greeting": "Hello World :D"
+  },
+  "protectionLimits": {
+    "defaultLimit": 1,
+    "other": {
+      "vip": 5
+    }
+  },
+  "protectionRadius": 6,
+  "protectionWorlds": [
+    "world"
+  ],
+  "protectionMetaData": "metadata",
+  "autoReloadDelay": 300000,
+  "autoCancelDelay": 60000
+}
+----
+
+`onBreakEffect`.`enable`: enable the break effect.
+
+`onBreakEffect`.`effect`: set effect type. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html#enum_constant_summary[Effect list].
+
+`onPlaceEffect`.`enable`: enable the place effect.
+
+`onPlaceEffect`.`effect`: set effect type. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html#enum_constant_summary[Effect List].
+
+`protectionBlock`: set the ProtectionBlock Material. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum_constant_summary[Material List].
+
+`protectionFlags`: set the flag list for any region. http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags[Flag List].
+
+`protectionLimits`.`defaultLimit`: set default limit without any permission. If you want to disable, type 0.
+
+`protectionLimits`.`other`: add or remove the protection limits. Permission: `me.nikosgram.protection.limit.<key>`.
+
+`protectionRadius`: set the protection radius. For example: 6.
+
+`protectionWorlds`: add or remove allowed worlds.
+
+`protectionMetaData`: set block meta data for more security.
+
+`autoReloadDelay`: set delay for autosave.
+
+`autoCancelDelay`: set delay for invite autocancel.
