@@ -9,13 +9,13 @@ See the Configuration Page if you would like to change the block types, the dime
 When the player places the block it creates a WorldGuard Region that gives the player ownership of that area and in turn grief protection. If the player breaks the ProtectionBlock then they get the stone back and the region is removed from WorldGuard's Region List.
 
 ### Configuration:
-Check out the configuration file: [https://github.com/nikosgram13/OglofusBox/wiki/Oglofus-Protection---Configuration](https://github.com/nikosgram13/OglofusProtection/wiki/Configuration)
+Check out the configuration file: [https://github.com/nikosgram13/OglofusProtection/wiki/Configuration](https://github.com/nikosgram13/OglofusProtection/wiki/Configuration)
 
 ### Commands:
 Check out the command list: [https://github.com/nikosgram13/OglofusProtection/wiki/Commands](https://github.com/nikosgram13/OglofusProtection/wiki/Commands)
 
 ### Permissions:
-Check out the permission list: [https://github.com/nikosgram13/OglofusBox/wiki/Oglofus-Protection---Permissions](https://github.com/nikosgram13/OglofusProtection/wiki/Permissions)
+Check out the permission list: [https://github.com/nikosgram13/OglofusProtection/wiki/Permissions](https://github.com/nikosgram13/OglofusProtection/wiki/Permissions)
 
 ### Requirements:
 * [Java 7](http://java.com/en/download/manual.jsp)
@@ -26,6 +26,7 @@ Check out the permission list: [https://github.com/nikosgram13/OglofusBox/wiki/O
 
 ### Download:
 Download the latest version from: 
+* [GitHub](https://github.com/nikosgram13/OglofusProtection/releases/)
 * [Spigot](http://www.spigotmc.org/resources/oglofus-protection.4873/)
 
 ### Installation:
