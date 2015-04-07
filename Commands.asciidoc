@@ -1,0 +1,62 @@
+[width="100%",cols="^1m,4*^2e",frame="topbot",options="header"]
+|===
+|Command
+|Aliases
+|Description
+|Permission
+|Default
+
+|/version
+|-
+|Get the Oglofus-Protection version
+|oglofus.protection.command.version
+|ALL
+
+|/reload
+|-
+|Reload the Oglofus-Protection
+|oglofus.protection.command.reload
+|OP
+
+|/save
+|-
+|Force save the protection regions
+|oglofus.protection.command.save
+|OP
+
+|/debug
+|-
+|Debug the Oglofus-Protection
+|oglofus.protection.command.debug
+|OP
+
+|/give
+|-
+|Giving to you some protection blocks!
+|oglofus.protection.command.give
+|OP
+
+|/invite <player> [<id>]
+|-
+|Invite a player at your region!
+|oglofus.protection.command.invite
+|ALL
+
+|/info [<id>]
+|-
+|Get info from a Protection Area
+|oglofus.protection.command.info 
+|ALL
+
+|/kick <player> [<id>]
+|-
+|Kick a player at your Protection Area
+|oglofus.protection.command.kick
+|ALL
+
+|/accept
+|-
+|Accept a protection area invite
+|oglofus.protection.command.accept
+|ALL
+|===
