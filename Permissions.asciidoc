@@ -1,0 +1,50 @@
+[width="100%",cols="^1m,2*^2e",frame="topbot",options="header"]
+|===
+|Permission
+|Description
+|Default
+
+|oglofus.protection.command
+|Access to /protection command
+|ALL
+
+|oglofus.protection.command.accept
+|Access to /protection accept command
+|ALL
+
+|oglofus.protection.command.info
+|Access to /protection info command
+|ALL
+
+|oglofus.protection.command.invite
+|Access to /protection invite command
+|ALL
+
+|oglofus.protection.command.kick
+|Access to /protection kick command
+|ALL
+
+|oglofus.protection.command.version
+|Access to /protection version command
+|ALL
+
+|oglofus.protection.command.give
+|Access to /protection give command
+|OP
+
+|oglofus.protection.command.debug
+|Access to /protection debug command
+|OP
+
+|oglofus.protection.command.save
+|Access to /protection save command
+|OP
+
+|oglofus.protection.command.reload
+|Access to /protection reload command
+|OP
+
+|protection.oglofus.bypass
+|With this permission a player has any access
+|OP
+|===
