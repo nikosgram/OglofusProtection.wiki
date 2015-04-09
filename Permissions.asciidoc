@@ -47,4 +47,8 @@
 |protection.oglofus.bypass
 |With this permission a player has any access
 |OP
+
+|protection.oglofus.limit.<limit>
+|-
+|OP
 |===
