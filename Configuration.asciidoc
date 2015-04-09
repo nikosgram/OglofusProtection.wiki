@@ -21,6 +21,7 @@
     }
   },
   "protectionRadius": 6,
+  "protectionVert": false,
   "protectionWorlds": [
     "world"
   ],
@@ -47,6 +48,8 @@
 `protectionLimits`.`other`: add or remove the protection limits. Permission: `me.nikosgram.protection.limit.<key>`.
 
 `protectionRadius`: set the protection radius. For example: 6.
+
+`protectionVert`: If this option is enable the protection region expend from bedrock to skylimit.
 
 `protectionWorlds`: add or remove allowed worlds.
 
