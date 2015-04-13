@@ -27,6 +27,7 @@ Check out the permission list: [https://github.com/nikosgram13/OglofusProtection
 ### Download:
 Download the latest version from: 
 * [GitHub](https://github.com/nikosgram13/OglofusProtection/releases/)
+* [BukkitDev](http://dev.bukkit.org/bukkit-plugins/oglofusprotection/)
 * [Spigot](http://www.spigotmc.org/resources/oglofus-protection.4873/)
 
 ### Installation:
