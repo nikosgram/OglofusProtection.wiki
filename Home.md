@@ -36,4 +36,8 @@ Download the latest version from:
 3. Copy the OglofusProtection-version.jar file into the plugins folder.
 4. Start your server.
 
+## Servers:
+- play.hackypixelz.net
+- play.piggy-craft.eu
+
 > Check your server log for errors. If you encounter errors, see the troubleshooting page.
