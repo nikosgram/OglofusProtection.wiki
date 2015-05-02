@@ -27,7 +27,9 @@
   ],
   "protectionMetaData": "metadata",
   "autoReloadDelay": 300000,
-  "autoCancelDelay": 60000
+  "autoCancelDelay": 60000,
+  "allowWallEffect": true,
+  "wallEffectDelay": 40
 }
 ----
 
@@ -58,3 +60,7 @@
 `autoReloadDelay`: set delay for autosave.
 
 `autoCancelDelay`: set delay for invite autocancel.
+
+`allowWallEffect`: If this option is enable the effect wall was displayed.
+
+`wallEffectDelay`: The wall effect delay. scheduler delay.
